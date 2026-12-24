@@ -1,0 +1,40 @@
+ SecureKey Privacy Policy
+
+**Last updated:** December 24, 2026
+
+ 1. Introduction
+
+SecureKey is a browser extension that helps users generate passwords and evaluate password strength.
+
+We value your privacy and aim to keep your information on your own device.
+
+ 2. Information We Collect
+
+SecureKey does not collect, transmit, or sell personal information.
+
+Passwords entered into the Password Security Checker are processed locally in your browser and are not sent to SecureKey servers.
+
+Generated passwords are also created locally.
+
+ 3. Data Storage
+
+SecureKey does not store passwords or personal information on external servers.
+
+ 4. Third-Party Services
+
+SecureKey does not use third-party analytics or advertising services.
+
+ 5. Security
+
+SecureKey uses browser-based functionality to generate passwords locally. Password-strength results are estimates and should not be treated as guarantees of account security.
+
+ 6. Changes to This Policy
+
+This Privacy Policy may be updated if SecureKey's features or data practices change.
+
+ 7. Contact
+
+For privacy-related questions, contact:
+
+tihauplads@gmail.com
+
